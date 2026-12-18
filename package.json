@@ -1,0 +1,13 @@
+{
+  "name": "rate-limiter-javascript",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test_client.test.js"
+  }
+}
